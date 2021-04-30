@@ -11,6 +11,6 @@ CRUD 프로젝트
     * 프로젝트 참여자
 4. 회고
 
-###Credit
-    1. Gachudon
-    2. jjman2468
+### Credit
+1. Gachudon
+2. jjman2468
