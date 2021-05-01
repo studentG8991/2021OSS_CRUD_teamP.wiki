@@ -4,7 +4,7 @@ CRUD 프로젝트
 
 ### 목차
 0. [Home](https://github.com/Gachudon/2021OSS_CRUD_teamP/wiki)
-1. 개요
+1. [개요](https://github.com/Gachudon/2021OSS_CRUD_teamP/wiki/%EA%B0%9C%EC%9A%94)
 2. 상세
 3. 협업
     * 개발일지
